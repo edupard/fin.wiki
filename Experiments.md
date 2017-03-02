@@ -1,5 +1,3 @@
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+|Branch         | PL            | BS    | Gamma  | LR   | 
+| ------------- |:-------------:|:-----:|:------:|:----:|
+| 0             | URPL %        | 300   |  0.99  | 1e-3 |
